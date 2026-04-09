@@ -1,0 +1,13 @@
+# 핵심 프레임워크 및 웹 배포
+streamlit
+tensorflow
+
+# 이미지 처리 및 수치 계산
+numpy
+Pillow
+opencv-python-headless
+
+# 데이터 분석 및 시각화
+matplotlib
+seaborn
+scikit-learn
